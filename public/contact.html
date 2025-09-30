@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - MDLR Logistic Services</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="img/dlogo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Sticky Header with Logo and Navbar -->
+  <header>
+    <div class="header-top">
+      <a href="index.html">
+        <div class="logo-container">
+          <img src="img/hlogo.png" alt="MDLR Logo" class="header-logo">
+        </div>
+      </a>
+
+      <!-- Navbar -->
+      <nav id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn-primary header-btn">Get Started</a>
+
+      <!-- Dropdown button -->
+      <button class="nav-toggle">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- Contact Page Section -->
+  <section class="contact-page">
+    <div class="contact-grid">
+      <!-- Left side: Form -->
+      <div class="contact-form-wrapper">
+        <h2>Get in Touch</h2>
+        <p>Have a question or need a quote? Fill out the form below and we'll get back to you shortly.</p>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Right side: Details -->
+      <div class="contact-details-wrapper">
+        <h3>Contact Details</h3>
+        <div class="contact-info">
+          <h4>Our Office</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Unit D, L6 B3 Westwood Mansion, <br>Brgy. Paradahan 1, Tanza, Cavite, - 4108 Philippines</p>
+          <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3862.887647313344!2d120.85695681483875!3d14.3985869898516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3396305555555555%3A0x446cecce23bb2615!2sWestwood%20Mansion!5e0!3m2!1sen!2sph!4v1680000000000!5m2!1sen!2sph" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <h4>Email Us</h4>
+          <p><a href="mailto:info.mdlrlogistics@gmail.com"><i class="fas fa-envelope"></i> info.mdlrlogistics@gmail.com</a></p>
+          <h4>Call Us</h4>
+          <p><a href="tel:09218826688"><i class="fas fa-phone-alt"></i> 0921 882 6688</a> (Mobile)</p>
+          <p><a href="tel:(046)8903995"><i class="fas fa-phone-alt"></i> (046) 890 3995</a> (Tel)</p>
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=100090849096654" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-container">
+    <div class="footer-main">
+      <div class="footer-logo">
+        <a href="index.html">
+          <img src="img/wlogo.jpg" alt="MDLR Logo">
+        </a>
+        <p>We Inspire Every Business' Success!</p>
+      </div>
+      <div class="footer-links">
+        <h4>HOME</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-services">
+        <h4>WAREHOUSING</h4>
+        <ul>
+          <li><a href="services.html#freight">Freight Forwarding</a></li>
+          <li><a href="services.html#customs">Customs Brokerage</a></li>
+          <li><a href="services.html#consolidation">Consolidation</a></li>
+          <li><a href="services.html#trucking">Trucking Services</a></li>
+          <li><a href="services.html#packing">Packing and Crating</a></li>
+          <li><a href="services.html#courier">Courier Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/profile.php?id=100090849096654" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MDLR Logistic Services. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- AI Chatbot Component -->
+  <chat-bot></chat-bot>
+
+  <!-- External JS -->
+  <script src="js/main.js"></script>
+
+  <!-- Modular Firebase Scripts -->
+  <script type="module" src="js/firebase-config.js?v=2"></script>
+  <script type="module" src="js/chatbot.js?v=2"></script>
+
+</body>
+</html>
