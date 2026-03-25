@@ -35,46 +35,66 @@
   </header>
 
   <!-- Contact Page Section -->
-  <section class="contact-page">
-    <div class="contact-grid">
-      <!-- Left side: Form -->
-      <div class="contact-form-wrapper">
-        <h2>Get in Touch</h2>
-        <p>Have a question or need a quote? Fill out the form below and we'll get back to you shortly.</p>
-        <form class="contact-form" action="#" method="post">
-          <div class="form-group">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6" required></textarea>
-          </div>
-          <button type="submit" class="btn-primary">Send Message</button>
-        </form>
+  <section class="contact-us-section">
+    <div class="container">
+      <h2>Contact Our Sales Team</h2>
+      <p class="section-intro">We're here to help with all your logistics needs. Reach out to us through any of the methods below.</p>
+      <div class="contact-methods-grid">
+        <div class="contact-method-card">
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>Send us an email for quotes, and inquiries.</p>
+          <a href="mailto:info.mdlrlogistics@gmail.com">info.mdlrlogistics@gmail.com</a>
+        </div>
+        <div class="contact-method-card">
+          <i class="fas fa-phone-alt"></i>
+          <h3>Phone</h3>
+          <p>Call us for immediate assistance during business hours.</p>
+          <a href="tel:+639123456789">+63 927 453 9876</a>
+        </div>
+        <div class="contact-method-card">
+          <a href="https://maps.app.goo.gl/QunM9E6vn7jVcSYM6" target="_blank" rel="noopener" aria-label="Open MDLR office location in Google Maps">
+            <i class="fas fa-map-marker-alt"></i>
+          </a>
+          <h3>Our Office</h3>
+          <p>
+            <a href="https://maps.app.goo.gl/QunM9E6vn7jVcSYM6" target="_blank" rel="noopener">
+              Unit D, Lot 6 Block 3, Paradahan 1, Westwood Mansion, Tanza, 4108 Cavite
+            </a>
+          </p>
+        </div>
+        <div class="contact-method-card">
+          <i class="fab fa-facebook-f"></i>
+          <h3>Facebook</h3>
+          <p>Follow us for updates and announcements.</p>
+          <a href="https://www.facebook.com/profile.php?id=100090849096654" target="_blank">MDLR Logistics</a>
+        </div>
       </div>
 
-      <!-- Right side: Details -->
-      <div class="contact-details-wrapper">
-        <h3>Contact Details</h3>
-        <div class="contact-info">
-          <h4>Our Office</h4>
-          <p><i class="fas fa-map-marker-alt"></i> Unit D, L6 B3 Westwood Mansion, <br>Brgy. Paradahan 1, Tanza, Cavite, - 4108 Philippines</p>
-          <div class="map-container">
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3862.887647313344!2d120.85695681483875!3d14.3985869898516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3396305555555555%3A0x446cecce23bb2615!2sWestwood%20Mansion!5e0!3m2!1sen!2sph!4v1680000000000!5m2!1sen!2sph" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </div>
-          <h4>Email Us</h4>
-          <p><a href="mailto:info.mdlrlogistics@gmail.com"><i class="fas fa-envelope"></i> info.mdlrlogistics@gmail.com</a></p>
-          <h4>Call Us</h4>
-          <p><a href="tel:09218826688"><i class="fas fa-phone-alt"></i> 0921 882 6688</a> (Mobile)</p>
-          <p><a href="tel:(046)8903995"><i class="fas fa-phone-alt"></i> (046) 890 3995</a> (Tel)</p>
-          <h4>Follow Us</h4>
-          <div class="social-links">
-            <a href="https://www.facebook.com/profile.php?id=100090849096654" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <div class="location-showcase">
+        <div class="location-copy">
+          <span class="location-eyebrow">Find Us</span>
+          <h3>Visit MDLR Logistics Services</h3>
+          <p>Our office is pinned on Google Maps for easier navigation and walk-in visits.</p>
+          <p class="location-address">MDLR LOGISTICS SERVICES, Unit D, Lot 6 Block 3, Paradahan 1, Westwood Mansion, Tanza, 4108 Cavite</p>
+          <a
+            href="https://www.google.com/maps/place/MDLR+LOGISTICS+SERVICES/@14.3210196,120.8641807,19z/data=!3m1!4b1!4m6!3m5!1s0x33962b09627d0d07:0x64b311111827c8f2!8m2!3d14.3210183!4d120.8648244!16s%2Fg%2F11ltwrwvk2?entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener"
+            class="btn-secondary location-link"
+          >
+            Open in Google Maps
+          </a>
+        </div>
+        <div class="location-map-wrapper">
+          <div class="map-container location-map">
+            <iframe
+              src="https://www.google.com/maps?q=&layer=c&cbll=14.3208694,120.8648545&cbp=12,344.33,,0,5&output=svembed"
+              title="MDLR Logistics Services Street View"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
           </div>
         </div>
       </div>
@@ -88,7 +108,8 @@
         <a href="index.html">
           <img src="img/wlogo.jpg" alt="MDLR Logo">
         </a>
-        <p>We Inspire Every Business' Success!</p>
+        <p>Your Cargo. Our Hustle. One Smooth Ride.
+MDLR, Level Up!</p>
       </div>
       <div class="footer-links">
         <h4>HOME</h4>

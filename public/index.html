@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MDLR Logistic Services</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/conveyor.css">
+  <link rel="stylesheet" href="css/service.css">
   <link rel="icon" type="image/png" href="img/dlogo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
@@ -35,8 +38,11 @@
 
   <!-- Hero Section -->
   <section class="new-hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="img/vid.mp4" type="video/mp4">
+    </video>
     <div class="hero-content">
-      <h1>WE INSPIRE EVERY BUSINESS' SUCCESS!</h1>
+      <h1>Your Cargo. Our Hustle. One Smooth Ride. MDLR, Level Up!</h1>
       <p>Your trusted partner for seamless logistics and supply chain solutions.</p>
       <a href="contact.html" class="btn-primary">Inquire now!</a>
     </div>
@@ -51,29 +57,52 @@
         <a href="about.html" class="btn-secondary">Learn more</a>
       </div>
       <div class="about-image">
-        <img src="img/about-us.jpg" alt="About MDLR">
+        <img src="img/front.jpg" alt="About MDLR">
       </div>
     </div>
   </section>
 
   <!-- Services Section -->
   <section class="new-services">
-    <h2>OUR SERVICES</h2>
-    <div class="service-cards">
-      <div class="card">
-        <h3>Local Delivery</h3>
-        <p>Quick and safe delivery within the city or nearby regions.</p>
-      </div>
-      <div class="card">
-        <h3>Long-Distance Shipping</h3>
-        <p>Reliable transportation of goods across provinces and islands.</p>
-      </div>
-      <div class="card">
-        <h3>Warehousing</h3>
-        <p>Secure storage and inventory management for your products.</p>
+    <div class="conveyor-wrapper">
+      <div class="conveyor-belt">
+        <div class="card">
+          <div class="card-content">
+            <h3>Local Delivery</h3>
+            <p>Quick and safe delivery within the city or nearby regions.</p>
+          </div>
+          <i class="fa-solid fa-truck-moving card-carrier"></i>
+        </div>
+        <div class="card">
+          <div class="card-content">
+            <h3>Long-Distance Shipping</h3>
+            <p>Reliable transportation of goods across provinces and islands.</p>
+          </div>
+          <i class="fa-solid fa-truck-moving card-carrier"></i>
+        </div>
+        <div class="card">
+          <div class="card-content">
+            <h3>Warehousing</h3>
+            <p>Secure storage and inventory management for your products.</p>
+          </div>
+          <i class="fa-solid fa-truck-moving card-carrier"></i>
+        </div>
       </div>
     </div>
   </section>
+
+  <!-- Shipping Coverage Section -->
+  <section class="shipping-proof">
+    <div class="section-intro">
+      <h2>Proof of Global Delivery</h2>
+      <p>From local routes to international lanes, MDLR has already shipped to every major region worldwide. Join a team that keeps the world moving—and be part of the next milestone.</p>
+    </div>
+    <section class="shipping-coverage">
+      <div id="map-container"></div>
+  </section>
+  </section>
+
+
 
   <!-- Footer -->
   <footer class="footer-container">
@@ -82,7 +111,7 @@
         <a href="index.html">
           <img src="img/wlogo.jpg" alt="MDLR Logo">
         </a>
-        <p>We Inspire Every Business' Success!</p>
+        <p>Your Cargo. Our Hustle. One Smooth Ride. xMDLR, Level Up!</p>
       </div>
       <div class="footer-links">
         <h4>HOME</h4>
@@ -116,8 +145,10 @@
   <!-- AI Chatbot Component -->
   <chat-bot></chat-bot>
 
-  <!-- External JS -->
+  <!-- External JS --> 
   <script src="js/main.js"></script>
+  <script src="js/conveyor.js"></script>
+  <script src="js/service.js"></script>
   <!-- Modular Firebase Scripts -->
   <script type="module" src="js/firebase-config.js?v=2"></script>
   <script type="module" src="js/chatbot.js?v=2"></script>

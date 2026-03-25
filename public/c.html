@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="img/dlogo.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MDLR | Consolidation Services</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="img/dlogo.png">
 </head>
 <body>
+
+  <!-- Sticky Header with Logo and Navbar -->
+  <header>
     <div class="header-top">
       <a href="index.html">
         <div class="logo-container">
@@ -28,5 +31,75 @@
       <!-- Dropdown button -->
       <button class="nav-toggle">&#9776;</button>
     </div>
+  </header>
+
+  <!-- Consolidation Service Section -->
+  <section class="new-about">
+    <div class="about-content">
+      <div class="about-text">
+        <h2>CONSOLIDATION SERVICES</h2>
+        <p>MDLR's consolidation services are designed to optimize your supply chain by combining multiple smaller shipments into a single, larger one. This process offers significant cost savings, improved efficiency, and reduced risk of damage. We handle all the logistics, from collection to final delivery, ensuring your goods arrive at their destination securely and on time.</p>
+        <p><strong>Key benefits include:</strong></p>
+        <ul>
+          <li><strong>Reduced Costs:</strong> Lower freight charges by paying for one larger shipment instead of many small ones.</li>
+          <li><strong>Increased Efficiency:</strong> Streamline your shipping process with fewer deliveries to manage.</li>
+          <li><strong>Enhanced Security:</strong> Minimize the risk of damage or loss with consolidated handling.</li>
+        </ul>
+        <a href="contact.html" class="btn-secondary">Inquire Now</a>
+      </div>
+      <div class="about-image">
+        <img src="img/conso.jpg" alt="Consolidation Services">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-container">
+    <div class="footer-main">
+      <div class="footer-logo">
+        <a href="index.html">
+          <img src="img/wlogo.jpg" alt="MDLR Logo">
+        </a>
+        <p>Your Cargo. Our Hustle. One Smooth Ride.
+MDLR, Level Up!</p>
+      </div>
+      <div class="footer-links">
+        <h4>HOME</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-services">
+        <h4>WAREHOUSING</h4>
+        <ul>
+          <li><a href="services.html#freight">Freight Forwarding</a></li>
+          <li><a href="services.html#customs">Customs Brokerage</a></li>
+          <li><a href="c.html">Consolidation</a></li>
+          <li><a href="services.html#trucking">Trucking Services</a></li>
+          <li><a href="services.html#packing">Packing and Crating</a></li>
+          <li><a href="services.html#courier">Courier Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/profile.php?id=100090849096654" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MDLR Logistic Services. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- AI Chatbot Component -->
+  <chat-bot></chat-bot>
+
+  <!-- External JS -->
+  <script src="js/main.js"></script>
+  <!-- Modular Firebase Scripts -->
+  <script type="module" src="js/firebase-config.js?v=2"></script>
+  <script type="module" src="js/chatbot.js?v=2"></script>
+
 </body>
 </html>

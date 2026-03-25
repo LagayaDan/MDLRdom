@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 currentSlide = index;
             }
 
-            // Hide all slides
+
             slides.forEach(slide => {
                 slide.style.display = 'none';
             });
@@ -30,8 +30,8 @@ document.addEventListener('DOMContentLoaded', () => {
             showSlide(currentSlide + 1);
         }
 
-        // Show the initial slide and start the slideshow
+
         showSlide(currentSlide);
-        setInterval(nextSlide, 3000); // Change image every 3 seconds
+        setInterval(nextSlide, 3000);
     });
 });
